@@ -8,7 +8,9 @@ You say what you need, once. Head splits it into jobs, hires an agent for each, 
 
 > **Windows only for now.** Swarm AI has only been tried on Windows 11. It has code for macOS and Linux, but nobody has run it there yet, so expect problems. Reports are welcome.
 
-**Contents:** [What it is](#what-it-is) · [The idea](#the-idea-behind-it) · [Quick start](#quick-start) · [Use it with Claude Code](#use-it-with-claude-code) · [How it works](#how-it-works) · [Costs](#what-it-costs) · [Safety](#what-agents-may-do) · [Limits](#known-limits)
+**Swarm AI is an open-source project. Anyone can contribute and help to make it better:** [here is how](#contributing).
+
+**Contents:** [What it is](#what-it-is) · [The idea](#the-idea-behind-it) · [Quick start](#quick-start) · [Use it with Claude Code](#use-it-with-claude-code) · [How it works](#how-it-works) · [Costs](#what-it-costs) · [Safety](#what-agents-may-do) · [Limits](#known-limits) · [Contributing](#contributing)
 
 ## What it is
 
@@ -230,13 +232,15 @@ Write `node src/cli.js` before each of them:
 - Very large changes across a whole project have not been tried yet.
 - Only Claude agents are stopped from editing each other's files. The others are only told.
 
-## Tests
+## Contributing
 
-```
-npm test
-```
+Swarm AI is open source under the MIT licence. You may use it, change it and share it, and everyone is welcome to make it better.
 
-They run without any AI and cost nothing.
+- **Found a problem or have an idea?** Open an [issue](https://github.com/neemlama/swarm-ai/issues).
+- **Want to change something?** Fork the repository, make your change, run `npm test`, and open a pull request. The tests run without any AI and cost nothing.
+- **On a Mac or on Linux?** Just trying it there and reporting what happens is a great help.
+
+[CONTRIBUTING.md](CONTRIBUTING.md) has the details.
 
 ## Licence
 
