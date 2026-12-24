@@ -1,0 +1,7 @@
+{
+  "name": "swarm-ai",
+  "owner": { "name": "Neem Jangbu Lama" },
+  "plugins": [
+    { "name": "swarm-ai", "source": "./", "description": "One head AI splits your request into jobs, hires lightweight agents from several AI makers, and shows in a live graph how agents, files and decisions hang together." }
+  ]
+}

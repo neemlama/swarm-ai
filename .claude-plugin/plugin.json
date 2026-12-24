@@ -1,0 +1,10 @@
+{
+  "name": "swarm-ai",
+  "version": "0.1.0",
+  "description": "One head AI splits your request into jobs, hires lightweight agents from several AI makers, and shows in a live graph how agents, files and decisions hang together.",
+  "author": { "name": "Neem Jangbu Lama" },
+  "homepage": "https://github.com/neemlama/swarm-ai",
+  "repository": "https://github.com/neemlama/swarm-ai",
+  "license": "MIT",
+  "keywords": ["multi-agent", "messaging", "coordination", "sessions"]
+}
